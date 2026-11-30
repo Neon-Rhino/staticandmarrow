@@ -5,6 +5,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Lore &amp; Dispatches — Static and Marrow</title>
 <meta name="description" content="World lore, updates from the author, and field dossiers for Static and Marrow.">
+<link rel="canonical" href="https://staticandmarrow.com/lore">
+<meta property="og:title" content="Lore &amp; Dispatches — Static and Marrow">
+<meta property="og:description" content="World lore, updates from the author, and field dossiers for Static and Marrow.">
+<meta property="og:url" content="https://staticandmarrow.com/lore">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://staticandmarrow.com/assets/cover.jpg">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -141,7 +147,7 @@
         This is a prequel to Static and Marrow — we recommend reading that first.
       </p>
       <div class="field-notes">
-        <p><!-- Prequel description goes here. --></p>
+        <p>A prequel is in the works. More details soon.</p>
       </div>
     </div>
 
@@ -171,11 +177,11 @@
 <script>
   document.getElementById('year').textContent = new Date().getFullYear();
 
-  // Author updates: newest open issues posted by the repo owner, shown as text bubbles.
+  // Author updates: newest open issues labeled author-update, shown as text bubbles.
   (function () {
     var thread = document.getElementById('phone-thread');
     var url = 'https://api.github.com/repos/Neon-Rhino/staticandmarrow/issues' +
-              '?state=open&creator=Neon-Rhino&sort=created&direction=desc&per_page=10';
+              '?labels=author-update&state=open&creator=Neon-Rhino&sort=created&direction=desc&per_page=10';
 
     function stamp(iso) {
       var d = new Date(iso);
@@ -195,7 +201,7 @@
       .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
       .then(function (items) {
         var posts = items.filter(function (i) { return !i.pull_request; }).slice(0, 5).reverse();
-        if (!posts.length) { empty('No new messages.'); return; }
+        if (!posts.length) { empty('No updates yet. Check back soon.'); return; }
         thread.innerHTML = '';
         posts.forEach(function (i) {
           var msg = document.createElement('div');
