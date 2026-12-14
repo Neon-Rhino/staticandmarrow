@@ -1,7 +1,5 @@
-/* Static and Marrow — shared site styles
-   Accent color pulled loosely from Kurt's cyan-blue eyes on the cover.
-   Swap --accent / --bg-charcoal / --bg-charcoal-deep once final cover
-   palette values are pulled, per the layout brief. */
+/* Static and Marrow — shared site styles.
+   Accent color pulled loosely from Kurt's cyan-blue eyes on the cover. */
 
 :root {
   --bg-charcoal: #16181a;
@@ -24,14 +22,6 @@ html, body {
 
 body {
   background-color: var(--bg-charcoal-deep);
-  /* Placeholder background treatment until the purpose-built wide
-     background image is generated (see layout brief — Open/Deferred).
-     Replace this gradient with:
-       background-image: url('assets/bg-home-wide.jpg');
-       background-size: cover;
-       background-position: center;
-     and add a matching assets/bg-home-mobile.jpg swapped in via the
-     media query near the bottom of this file. */
   background-image:
     radial-gradient(ellipse at center, rgba(255,255,255,0.02) 0%, rgba(0,0,0,0) 60%),
     linear-gradient(120deg, var(--bg-charcoal) 0%, var(--bg-charcoal-deep) 45%, var(--bg-charcoal-deep) 55%, var(--bg-charcoal) 100%);
@@ -409,8 +399,6 @@ section.lore-section {
 
 @media (max-width: 640px) {
   body {
-    /* Placeholder mobile treatment — swap for the dedicated vertical
-       background crop once produced (see layout brief). */
     background-image:
       radial-gradient(ellipse at center, rgba(255,255,255,0.02) 0%, rgba(0,0,0,0) 70%),
       linear-gradient(180deg, var(--bg-charcoal) 0%, var(--bg-charcoal-deep) 50%, var(--bg-charcoal) 100%);
