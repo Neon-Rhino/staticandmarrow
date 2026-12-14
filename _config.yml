@@ -1,0 +1,4 @@
+# Repository notes stay in git. Jekyll already builds this site for
+# GitHub Pages, and exclude keeps README.md out of the published files.
+exclude:
+  - README.md
