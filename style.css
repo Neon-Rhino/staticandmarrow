@@ -153,6 +153,20 @@ h1.title-bar {
   color: var(--bone-dim);
 }
 
+.release-notice {
+  margin: 1.15rem auto 0;
+  max-width: 34rem;
+  font-size: 1.05rem;
+  font-style: italic;
+  line-height: 1.55;
+  color: var(--bone-dim);
+}
+
+.release-notice em {
+  font-style: italic;
+  color: var(--bone);
+}
+
 section.about h2, section.lore-section h2, section.opening h2, section.book-about h2 {
   font-family: 'Helvetica Neue', Arial, sans-serif;
   font-weight: 400;
